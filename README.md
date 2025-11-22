@@ -1,8 +1,8 @@
 # The-Banking-System
-DISCLAIMER : This is a human generated Banking system demo using Python , Do not use this for Real Life Financial Transactions! 
-<br>
-Thank You.
-<br>
+#DISCLAIMER : This is a human generated Banking system demo using Python , Do not use this for Real Life Financial Transactions! 
+#<br>
+#Thank You.
+#<br>
 print( ' BANK of VELLORE INSTITUTE OF TECHNOLOGY BHOPAL UNIVERSITY ')
 balance = 0
 while True :
